@@ -5,218 +5,179 @@
 
 # 1
 def task1_sum_of_two_numbers(a, b):
-    """
-    Task 1:
-    Write a function that accepts two numbers (a and b) as parameters
-    and returns their sum.
-    Test the function by calling it with different numbers.
-    """
-    pass
+	result = a + b
+	return result
+print(task1_sum_of_two_numbers(10,5))
+	
 
 
 # 2
 def task2_square_number(n):
-    """
-    Task 2:
-    Write a function that accepts a number and returns its square.
-    Example: square_number(5) → 25
-    """
-    pass
+	result = n * n
+	return result
+print(task2_square_number(5))	
+
 
 
 # 3
 def task3_greet_user(name):
-    """
-    Task 3:
-    Write a function that accepts a person's name as a parameter
-    and prints a greeting message like: "Hello, John!"
-    """
-    pass
+	return f"hello {name}"
+print(task3_greet_user("k9ine"))	
+    
 
 
 # 4
 def task4_area_of_rectangle(length, width):
-    """
-    Task 4:
-    Write a function that accepts the length and width of a rectangle
-    and returns its area.
-    Formula: area = length * width
-    """
-    pass
+	area = length * width
+	return area
+print(task4_area_of_rectangle(10,5))	 
+    
+    
 
 
 # 5
 def task5_perimeter_of_square(side):
-    """
-    Task 5:
-    Write a function that accepts the side length of a square
-    and returns its perimeter.
-    Formula: perimeter = 4 * side
-    """
-    pass
+	perimeter = 4 * side
+	return perimeter
+print(task5_perimeter_of_square(10))	
+
 
 
 # 6
 def task6_celsius_to_fahrenheit(celsius):
-    """
-    Task 6:
-    Write a function that converts a temperature from Celsius to Fahrenheit.
-    Formula: (celsius * 9/5) + 32
-    """
-    pass
+	result = (celsius * 9/5) + 32
+	return result
+print(task6_celsius_to_fahrenheit(5))	
+
 
 
 # 7
 def task7_find_max(a, b, c):
-    """
-    Task 7:
-    Write a function that accepts three numbers as parameters
-    and returns the largest number.
-    """
-    pass
+	if a >= b and a >= c:
+		return a
+	elif b >= a and b >= c:
+		return b
+	else:
+		return c
+print(task7_find_max(10,20,30))				
+
 
 
 # 8
 def task8_even_or_odd(n):
-    """
-    Task 8:
-    Write a function that accepts a number and returns
-    "Even" if the number is even, and "Odd" if the number is odd.
-    """
-    pass
+	if n % 2 == 0:
+		return "even"
+	else:
+		return "odd"
+print(task8_even_or_odd(5))			
+
 
 
 # 9
 def task9_count_vowels(word):
-    """
-    Task 9:
-    Write a function that accepts a word as a parameter
-    and returns the number of vowels (a, e, i, o, u) in the word.
-    Example: count_vowels("apple") → 2
-    """
-    pass
+	vowels = "a,e,i,o,u"
+	count = 0
+	for chart in word:
+		if chart in vowels:
+			count +=1
+	return count		
+print(task9_count_vowels("apple"))		
 
 
 # 10
 def task10_multiply_list(numbers):
-    """
-    Task 10:
-    Write a function that accepts a list of numbers as a parameter
-    and returns the product of all the numbers in the list.
-    Example: multiply_list([1, 2, 3, 4]) → 24
-    """
-    pass
-
+	result = 1
+	for num in numbers:
+		result *= num
+	return result	
+print(task10_multiply_list([1,2,3,4]))		
+    
 
 # 11
 def task11_reverse_string(text):
-    """
-    Task 11:
-    Write a function that accepts a string as a parameter
-    and returns the string reversed.
-    Example: reverse_string("hello") → "olleh"
-    """
-    pass
+	result = f"{text[::-1]}"
+	return result
+print(task11_reverse_string("hello"))		
 
 
 # 12
 def task12_is_prime(n):
-    """
-    Task 12:
-    Write a function that accepts a number as a parameter
-    and returns True if the number is prime, otherwise False.
-    """
-    pass
-
+	if n < 1:
+		return False
+	for i in range(2,n):
+		if n % i == 0:
+			return False
+	return True			
+print(task12_is_prime(5))			
+ 
 
 # 13
+name = "local variable"
 def task13_scope_demo():
-    """
-    Task 13:
-    Demonstrate local and global scope.
-    Create a global variable, and then inside a function,
-    create a local variable with the same name. Print both
-    to show how local and global scope works.
-    """
-    pass
-
+	name = "global variable"
+	print(name)
+task13_scope_demo()
+print(name)
 
 # 14
 def task14_sum_list(numbers):
-    """
-    Task 14:
-    Write a function that accepts a list of numbers
-    and returns the sum of all the elements in the list.
-    Do not use Python's built-in sum() function.
-    """
-    pass
+	result = 0
+	for num in numbers:
+		result += num
+	return result
+print(task14_sum_list([1,2,3,4,5]))		
 
 
 # 15
 def task15_average_of_list(numbers):
-    """
-    Task 15:
-    Write a function that accepts a list of numbers
-    and returns the average.
-    Formula: average = sum of numbers / count of numbers
-    """
-    pass
+	total = sum(numbers)
+	count = len(numbers)
+	average = total / count
+	return average
+print(task15_average_of_list([10,20,30,40]))	
 
 
 # 16
 def task16_factorial(n):
-    """
-    Task 16:
-    Write a function that accepts a number and returns its factorial
-    using a loop (not recursion).
-    Example: factorial(5) → 120
-    """
-    pass
-
+	result = 1
+	for i in range(1,n+1):
+		result *= i
+	return result
+print(task16_factorial(5))		
 
 # 17
 def task17_palindrome_check(word):
-    """
-    Task 17:
-    Write a function that checks if a word is a palindrome.
-    A palindrome reads the same forwards and backwards.
-    Example: palindrome_check("madam") → True
-    """
-    pass
-
+	if word == word[::-1]:
+		return True
+	else:
+		return False	
+print(task17_palindrome_check("madam"))		
 
 # 18
 def task18_convert_minutes_to_hours(minutes):
-    """
-    Task 18:
-    Write a function that accepts minutes as input
-    and converts it into hours and minutes.
-    Example: 130 minutes → "2 hour(s) 10 minute(s)"
-    """
-    pass
-
+	hours = minutes // 60
+	total_minutes = minutes % 60
+	return f"{hours}hours  {total_minutes}minutes"
+print(task18_convert_minutes_to_hours(30))	
 
 # 19
 def task19_find_min(numbers):
-    """
-    Task 19:
-    Write a function that accepts a list of numbers
-    and returns the smallest number.
-    Do not use Python's built-in min() function.
-    """
-    pass
+	smallest = numbers[0]
+	for num in numbers:
+		if num < smallest:
+			smallest = num
+	return smallest
+print(task19_find_min([1,4,6,7,8]))			
+
 
 
 # 20
 def task20_simple_interest(principal, rate, time):
-    """
-    Task 20:
-    Write a function that calculates simple interest.
-    Formula: (principal * rate * time) / 100
-    """
-    pass
+	si = (principal*rate*time)/100
+	return si
+print(task20_simple_interest(1000,5,2))	
 
-
+'''
 # 21
 def task21_calculator(a, b, operation):
     """
@@ -567,3 +528,4 @@ def task50_weather_advice(temperature, raining):
     - Else → "Weather is fine"
     """
     pass
+    '''
