@@ -177,32 +177,58 @@ def task20_simple_interest(principal, rate, time):
 	return si
 print(task20_simple_interest(1000,5,2))	
 
-'''
+
 # 21
 def task21_calculator(a, b, operation):
-    """
-    Task 21:
-    Write a function that works like a simple calculator.
-    It should accept two numbers and an operation (+, -, *, /)
-    and return the result.
-    Example: calculator(4, 2, "+") → 6
-    """
-    pass
+	if operation == "+":
+		return a + b
+	elif operation == "-":
+		return a-b
+	elif operation == "*":
+		return a*b
+	elif operation == "/":
+		return a/b
+	else:
+		return f"invalid operation"	
+print(task21_calculator(10,20,"+"))					
 
 
 # 22
 def task22_string_length(text):
-    """
+	count = 0
+	for i in text:
+		count +=1
+	return count
+print(task22_string_length("hello"))		
+"""
     Task 22:
     Write a function that accepts a string
     and returns its length without using len().
-    """
-    pass
+"""
+   
+
 
 
 # 23
 def task23_grade_student(score):
-    """
+	if score < 0 or score > 100:
+		return f"invalid score"
+	if score >=70 and score <= 100:
+		return f"grade: A"
+	elif score >= 60 and score <= 69:
+		return f"grade: B"
+	elif score >=50 and score <=59:
+		return f"grade: C"
+	elif score >=40 and score <=40:
+		return f"grade: D"
+	elif score >= 30 and score <=39:
+		return f"grade: E"
+	elif score >= 0 and score <= 29:
+		return f"grade: F"
+	else:
+		return "invalid score"	
+print(task23_grade_student(50))							
+"""
     Task 23:
     Write a function that accepts a score (0–100)
     and returns the grade based on this scale:
@@ -212,31 +238,40 @@ def task23_grade_student(score):
     D: 40–49
     E: 30–39
     F: 0–29
-    """
-    pass
+"""
+  
 
 
 # 24
 def task24_swap_values(a, b):
-    """
+	return (b,a)
+print(task24_swap_values(10,20))
+
+"""
     Task 24:
     Write a function that accepts two values
     and returns them swapped.
     Example: swap_values(3, 7) → (7, 3)
-    """
-    pass
+"""
 
 
 # 25
+counter = 0
 def task25_scope_counter():
-    """
+	global counter
+	counter += 1
+	return counter
+print(task25_scope_counter())	
+print(task25_scope_counter())
+print(task25_scope_counter())
+"""
     Task 25:
     Create a counter function that uses a global variable.
     Each time the function is called, it should increase
     the counter by 1 and print the current count.
     This demonstrates modifying global variables inside functions.
-    """
-    pass
+"""
+   
 
 
 # ================================
@@ -245,30 +280,47 @@ def task25_scope_counter():
 
 # 26
 def task26_calculate_bmi(weight, height):
-    """
+	bmi  = weight / (height**2)
+	return f"{bmi:.2f}"
+print(task26_calculate_bmi(10,20))	
+"""
     Task 26:
     Write a function that accepts weight (kg) and height (m),
     and returns the Body Mass Index (BMI).
     Formula: BMI = weight / (height^2)
     Round the result to 2 decimal places.
-    """
-    pass
+"""
+
 
 
 # 27
 def task27_discounted_price(price, discount_percent):
-    """
+	discount = (price*discount_percent) / 100
+	return discount
+print(task27_discounted_price(20,10))	
+"""
     Task 27:
     Write a function that accepts an item's price and discount percentage,
     and returns the final price after discount.
     Example: discounted_price(1000, 20) → 800
-    """
-    pass
+"""
+
 
 
 # 28
 def task28_movie_ticket_price(age):
-    """
+	if age < 12 :
+		print(500)
+	elif age < 18:
+		print(700)
+	elif age < 60:
+		print(1000)	
+	elif age >= 60:
+		print("you are too old sir, you got your ticket back")
+	else:
+		print("invalid number")			
+(task28_movie_ticket_price(70))		
+"""
     Task 28:
     Write a function that determines ticket price based on age:
     - Age < 12: 500
@@ -276,31 +328,39 @@ def task28_movie_ticket_price(age):
     - 18 <= Age < 60: 1000
     - Age >= 60: 600
     Return the ticket price.
-    """
-    pass
+"""
+  
 
 
 # 29
 def task29_shopping_total(prices):
-    """
+	count = 0
+	for price in prices:
+		count += price
+	return count
+print(task29_shopping_total([1,2,3,4,5]))		
+	
+"""
     Task 29:
     Write a function that accepts a list of item prices
     and returns the total cost of all items.
-    """
-    pass
+"""
+    
 
 
 # 30
 def task30_convert_to_seconds(hours, minutes, seconds):
-    """
+	total_seconds = (hours*3600) + (minutes*60) + minutes
+	return total_seconds
+print(task30_convert_to_seconds(1,1,1))	
+"""
     Task 30:
     Write a function that accepts hours, minutes, and seconds
     and converts the entire time to total seconds.
     Example: 1h 1m 1s → 3661 seconds
-    """
-    pass
+"""
 
-
+'''
 # 31
 def task31_find_median(numbers):
     """
